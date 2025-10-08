@@ -1,0 +1,133 @@
+/* FULL PAGE BLUE BACKGROUND */
+html, body {
+  height: 100%;
+  margin: 0;
+  background-color: #7da7f8; /* bright blue like your image */
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* HEADER TITLE BAR */
+header {
+  background-color: #7da7f8;
+  border: 3px solid orange;
+  text-align: center;
+  padding: 10px;
+  margin: 15px;
+}
+
+header h1 {
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* MAIN CONTAINER: FORM (LEFT) + LOGO (RIGHT) */
+.main-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center; /* keeps logo vertically centered */
+  padding: 20px 60px;
+  height: calc(100vh - 120px); /* fills screen below header */
+  box-sizing: border-box;
+}
+
+/* LEFT FORM SECTION */
+.form-section {
+  width: 50%;
+  color: #000;
+}
+
+.form-section h2 {
+  font-size: 22px;
+  text-decoration: underline;
+  color: #000;
+}
+
+/* FORM FIELDS */
+.form-group {
+  margin-bottom: 10px;
+}
+
+label {
+  display: inline-block;
+  width: 160px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select {
+  width: 200px;
+  padding: 5px;
+  border: 1px solid #999;
+  border-radius: 4px;
+}
+
+/* SECTION TITLES */
+.section-title {
+  margin-top: 20px;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+/* BUTTONS */
+.button-group {
+  margin-top: 15px;
+}
+
+input[type="submit"],
+input[type="reset"] {
+  background-color: orange;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+  background-color: #cc7000;
+}
+
+/* RIGHT LOGO SECTION */
+.logo-section {
+  width: 40%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* OVAL FRAME AROUND LOGO */
+.oval-frame {
+  width: 280px;
+  height: 400px;
+  border: 6px solid orange;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #7da7f8;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+.oval-frame img {
+  width: 230px;
+  height: auto;
+}
+
+/* RESPONSIVE FIXES */
+@media (max-width: 800px) {
+  .main-container {
+    flex-direction: column;
+    height: auto;
+  }
+  .form-section, .logo-section {
+    width: 100%;
+  }
+  .oval-frame {
+    margin-top: 20px;
+  }
+}

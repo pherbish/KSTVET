@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wasafiri Mamboleo Transporters</title>
+  <link rel="stylesheet" href="Css/style.css">
+</head>
+
+<body>
+  <!-- Title Bar -->
+  <header>
+    <h1>WASAFIRI MAMBOLEO TRANSPORTERS</h1>
+  </header>
+
+  <!-- Main Content (Form + Logo Side by Side) -->
+  <main class="main-container">
+    <!-- Left Side: Passenger Info Form -->
+    <section class="form-section">
+      <h2>Passenger Information</h2>
+
+      <form>
+        <div class="form-group">
+          <label for="fname">Name:</label>
+          <input type="text" id="fname" name="fname" required>
+        </div>
+
+        <div class="form-group">
+          <label for="pNumber">Telephone:</label>
+          <input type="tel" id="pNumber" name="pNumber" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email">
+        </div>
+
+        <div class="form-group">
+          <label for="hcounty">Home County:</label>
+          <input type="text" id="hcounty" name="hcounty">
+        </div>
+
+        <div class="form-group">
+          <label for="htown">Home Town:</label>
+          <input type="text" id="htown" name="htown">
+        </div>
+
+        <p class="section-title">Preferred Modes of Payment:</p>
+        <label><input type="checkbox" name="payment" value="Cash"> Cash</label><br>
+        <label><input type="checkbox" name="payment" value="Mpesa"> Mpesa</label><br>
+        <label><input type="checkbox" name="payment" value="Pesapap"> Pesa Pap</label><br>
+        <label><input type="checkbox" name="payment" value="Cheque"> Cheque</label><br>
+        <label><input type="checkbox" name="payment" value="Bank"> Bank Deposit</label>
+
+        <p class="section-title">Preferred Mode of Transport:</p>
+        <label><input type="radio" name="transport" value="Road"> Road</label><br>
+        <label><input type="radio" name="transport" value="Railway"> Railway</label><br>
+        <label><input type="radio" name="transport" value="Air"> Air</label>
+
+        <div class="form-group">
+          <label for="origin">Origin City (Select):</label>
+          <select id="origin" name="origin">
+            <option value="Nairobi">Nairobi</option>
+            <option value="Kisumu">Kisumu</option>
+            <option value="Mombasa">Mombasa</option>
+            <option value="Nakuru">Nakuru</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="destination">Destination City (Select):</label>
+          <select id="destination" name="destination">
+            <option value="Nairobi">Nairobi</option>
+            <option value="Kisumu">Kisumu</option>
+            <option value="Mombasa">Mombasa</option>
+            <option value="Nakuru">Nakuru</option>
+          </select>
+        </div>
+
+        <div class="button-group">
+          <input type="submit" value="Submit">
+          <input type="reset" value="Cancel">
+        </div>
+      </form>
+    </section>
+
+    <!-- Right Side: Logo -->
+    <aside class="logo-section">
+      <div class="oval-frame">
+        <img src="Media/Capture.PNG" alt="Wasafiri Mamboleo Logo">
+      </div>
+    </aside>
+  </main>
+</body>
+</html>
